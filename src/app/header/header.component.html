@@ -1,0 +1,36 @@
+<mat-toolbar class="nav">
+  <img src="/assets/Group.svg" alt="logo" class="logo" />
+
+  <div class="nav-content" [ngClass]="{ active: isMenuOpen }">
+    <ul class="menu">
+      <li><a mat-button href="" (click)="closeMenu()">Home</a></li>
+      <li><a mat-button href="about" (click)="closeMenu()">How it works</a></li>
+      <li><a mat-button href="services" (click)="closeMenu()">Find Work</a></li>
+      <li><a mat-button href="contact" (click)="closeMenu()">Resources</a></li>
+      <li class="mobile-login">
+        <button mat-raised-button color="primary" class="login-btn">
+          Login
+          <span class="button-row">
+            <img src="/assets/arrow.svg" alt="logo" class="logo" />
+          </span>
+        </button>
+      </li>
+    </ul>
+  </div>
+
+  <button mat-raised-button color="primary" class="login-btn desktop-login">
+    Login
+    <span class="button-row">
+      <img src="/assets/arrow.svg" alt="logo" class="logo" />
+    </span>
+  </button>
+
+  <button
+    mat-icon-button
+    class="menu-icon"
+    (click)="toggleMenu()"
+    aria-label="Menu"
+  >
+    <mat-icon>{{ isMenuOpen ? "close" : "menu" }}</mat-icon>
+  </button>
+</mat-toolbar>

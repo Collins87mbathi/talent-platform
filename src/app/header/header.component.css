@@ -1,0 +1,128 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  padding: 0 40px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex: 1;
+  justify-content: center;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  text-transform: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.login-btn {
+  background-color: #35A839 !important;
+  color: white !important;
+  border-radius: 25px !important;
+  padding: 0 30px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobile-login {
+  display: none;
+}
+
+.button-row {
+    width: 11px;
+    height: 11px;
+}
+
+.menu-icon {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 0 20px;
+  }
+
+  .nav-content {
+    position: fixed;
+    top: 55px;
+    right: -100%;
+    width: 280px;
+    height: calc(100vh - 64px);
+    background-color: #fff;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding-top: 20px;
+    z-index: 1000;
+    transition: right 0.3s ease-in-out;
+    gap: 0;
+  }
+
+  .nav-content.active {
+    right: 0 !important;
+  }
+
+  .menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  .menu li {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .menu li a {
+    width: 100%;
+  }
+
+  .desktop-login {
+    display: none;
+  }
+
+  .mobile-login {
+    display: block;
+    padding: 20px;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 20px;
+  }
+
+  /* .mobile-login .login-btn {
+    width: 100%;
+  } */
+
+  .menu-icon {
+    display: block;
+  }
+}
